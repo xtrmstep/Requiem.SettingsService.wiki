@@ -4,6 +4,7 @@ The service provides routines to get initial configuration for URL Frontier (see
 
 # Functions #
 * Provides UI access to add/modify settings
-* Provides endpoint to read crawler settings
-* Provides endpoint to read analyser settings
-* Provides endpoint to read URL queue settings
+* Provides endpoint to read/write crawler settings
+* Provides endpoint to read/write analyser settings
+* Provides endpoint to read/write URL queue settings
+
