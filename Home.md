@@ -1,13 +1,18 @@
 [&raquo; Requiem Wiki](https://github.com/xtrmstep/requiem/wiki)
 ***
-The Settings service provides initial data for setting up crawler and analytical services at first start.
-It can be requested to obtain the following:
+# Main
+The Settings service provides a single point to configure the crawler. The crawler uses the service to initialize itself during startup.
+Now the service allows to configure:
 
-1. Crawler settings
-  1. Default crawler rules
-  2. Crawler rules per domain
-  3. Initial seed for the URL Frontier
-2. Analyzer settings
-  1. Rules to extract different numeric measures
+1. Crawler general settings
+2. Seed URLs
+3. Extraction rules
 
-The service is read-write so the client can save data to share it between other worker-services.
+The settings are common for all URLs.
+
+# Roadmap
+1. Extraction rules per domain
+2. Monitoring of the crawler
+   1. URL Frontier. Read only view of the crawling progress, found URLs and date of updates.
+   2. Ad-Hoc extraction rules per domains. Extraction rules for domains not in Seed URLs list.
+   3. Crawling errors log
