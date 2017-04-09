@@ -16,3 +16,4 @@ The settings are common for all URLs.
    1. URL Frontier. Read only view of the crawling progress, found URLs and date of updates.
    2. Ad-Hoc extraction rules per domains. Extraction rules for domains not in Seed URLs list.
    3. Crawling errors log
+3. Authorization
